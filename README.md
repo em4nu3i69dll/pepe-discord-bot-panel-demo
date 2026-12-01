@@ -70,7 +70,7 @@ npm run inicio
 
 ## 📝 Licencia: MIT License
 
-## 👤 Autor: Emanuel Duarte
+## 👤 Autor: Emanuel Nazareno Duarte (EM4NU3L69dll)
 
 Desarrollado con:
 - [Discord.js](https://discord.js.org/) - Librería de Discord API
@@ -94,3 +94,7 @@ https://pepe.em4nu3l69dll.dev/login
 - Dependencias actualizadas. La base de datos y el archivo de entorno dejan de formar parte de las nuevas versiones.
 
 Ejecutá `npm test` para comprobar los controles con usuarios y servidores ficticios. Estas pruebas no conectan un bot real a Discord.
+
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Se conserva la licencia y los permisos de uso ya publicados. [Alcance y condiciones](AUTORIA.md).
